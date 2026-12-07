@@ -278,6 +278,13 @@ our %observatories_western_north_america = (
 	      timezone => 'America/Los_Angeles',
 	  },
 
+	  "Goodsell Observatory, Carleton College, MN" => {
+	      latitude => 44.461778,
+	      longitude => -93.152194,
+	      timezone_integer => 6,
+	      timezone => 'America/Chicago',
+	  },
+
 					   );
 
 
